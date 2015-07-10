@@ -37,7 +37,7 @@ URL: /cms/infoadmin
 Format: Json
 
 ## Config
-API to get the site configuration like email address, passwords, ect for a specific domain.
+API to get the site configuration like email address, passwords, ect for a specific domain / site.
 ### setup
 Not yet implemented
 
