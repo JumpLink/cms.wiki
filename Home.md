@@ -21,7 +21,8 @@ Format: json
 
 Example:
 
-    { version: '0.1.0',
+    { 
+      version: '0.1.0',
       license: 'MIT',
       runtime: { title: 'iojs', version: 'v2.0.0' },
       config: { environment: 'development', port: 1327 }
